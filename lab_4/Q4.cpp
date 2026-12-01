@@ -51,4 +51,4 @@ int main()
     findSum(ptr);
 
     return 0;
-}
+} 
